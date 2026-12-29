@@ -52,6 +52,8 @@ flowchart LR
 | [**dataset-analysis**](https://github.com/PH-zip/dataset-analysis) | Exploratory analysis of red and white wine quality | Python · Streamlit |
 
 <div align="center">
+  <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/PH-zip/PH-zip/output/contributions.json&style=for-the-badge" alt="Contributions this year" />
+  <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PH-zip/PH-zip/output/snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/PH-zip/PH-zip/output/snake.svg" alt="Snake eating my contribution graph" />
