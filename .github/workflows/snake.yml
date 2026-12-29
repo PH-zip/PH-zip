@@ -21,6 +21,27 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
+      - name: Count contributions this year
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TZ: America/Recife
+        run: |
+          year=$(date +%Y)
+          total=$(gh api graphql \
+            -f login="${{ github.repository_owner }}" \
+            -f from="$year-01-01T00:00:00-03:00" \
+            -f to="$(date +%Y-%m-%dT%H:%M:%S-03:00)" \
+            -f query='query($login: String!, $from: DateTime!, $to: DateTime!) {
+              user(login: $login) {
+                contributionsCollection(from: $from, to: $to) {
+                  contributionCalendar { totalContributions }
+                }
+              }
+            }' \
+            --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
+          printf '{"schemaVersion":1,"label":"contributions in %s","message":"%s","color":"2ea043"}' \
+            "$year" "$total" > dist/contributions.json
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
