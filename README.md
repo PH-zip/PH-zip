@@ -51,8 +51,6 @@ flowchart LR
 | [**chronos-pomodoro**](https://github.com/PH-zip/chronos-pomodoro) | Pomodoro timer | React · TypeScript · Vite |
 | [**dataset-analysis**](https://github.com/PH-zip/dataset-analysis) | Exploratory analysis of red and white wine quality | Python · Streamlit |
 
-## `GET /contributions`
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PH-zip/PH-zip/output/snake-dark.svg" />
