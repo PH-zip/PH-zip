@@ -22,11 +22,14 @@ Host: github.com/PH-zip
 
 ## `GET /stack`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,php,laravel,nodejs,js,ts,react,tailwind,bootstrap,postgres,mysql,redis,rabbitmq,docker,azure,git,linux,postman&perline=10" alt="Python, FastAPI, PHP, Laravel, Node.js, JavaScript, TypeScript, React, Tailwind, Bootstrap, PostgreSQL, MySQL, Redis, RabbitMQ, Docker, Azure, Git, Linux, Postman" />
-</p>
+| Layer | Tools |
+|---|---|
+| **⚙️ Backend** | <img src="https://skillicons.dev/icons?i=python,fastapi,php,laravel,nodejs" height="40" alt="Python, FastAPI, PHP, Laravel, Node.js" /> |
+| **🎨 Frontend** | <img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,bootstrap" height="40" alt="TypeScript, JavaScript, React, Tailwind, Bootstrap" /> |
+| **🗄️ Data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,rabbitmq" height="40" alt="PostgreSQL, MySQL, Redis, RabbitMQ" /> |
+| **🚀 DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,azure,linux,git,postman" height="40" alt="Docker, Azure, Linux, Git, Postman" /> |
 
-**Also:** SQL Server · Oracle
+<sub>Also: SQL Server · Oracle · REST APIs · Webhooks</sub>
 
 ## `GET /how-i-work`
 
@@ -43,9 +46,19 @@ flowchart LR
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**TSP_Problem**](https://github.com/PH-zip/TSP_Problem) | Solves the Travelling Salesman Problem (Berlin52) with two metaheuristics | Python · Matplotlib |
-| [**dataset-analysis**](https://github.com/PH-zip/dataset-analysis) | Exploratory analysis of red and white wine quality | Python · Streamlit |
+| [**FastAPI**](https://github.com/PH-zip/FastAPI) | Orders API with user authentication (JWT) and database migrations | Python · FastAPI · SQLAlchemy · Alembic |
+| [**laravel-dashboard**](https://github.com/PH-zip/laravel-dashboard) | Web dashboard with authentication | PHP · Laravel · Fortify |
 | [**chronos-pomodoro**](https://github.com/PH-zip/chronos-pomodoro) | Pomodoro timer | React · TypeScript · Vite |
+| [**dataset-analysis**](https://github.com/PH-zip/dataset-analysis) | Exploratory analysis of red and white wine quality | Python · Streamlit |
+
+## `GET /contributions`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PH-zip/PH-zip/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/PH-zip/PH-zip/output/snake.svg" alt="Snake eating my contribution graph" />
+  </picture>
+</div>
 
 ## `POST /contact`
 
